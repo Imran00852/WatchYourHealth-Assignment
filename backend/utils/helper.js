@@ -1,0 +1,5 @@
+export const getNestedValue = (obj, path) => {
+  return path.split(".").reduce((acc, key) => {
+    return acc && acc[key] !== undefined ? acc[key] : null;
+  }, obj);
+};
